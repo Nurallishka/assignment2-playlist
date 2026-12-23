@@ -42,6 +42,6 @@ The link between Playlist and Song is aggregation because songs can exist indepe
 
 ## 4. Debugging and AI use
 
-The documentation generator initially stopped before writing images when the Java graphics environment tried to initialize a display. I fixed the generator by enabling headless mode before creating the images.
+At first, the documentation generator stopped before saving images because Java tried to use a screen. I fixed this by turning on a mode without a graphical interface before creating them.
 
-OpenAI Codex was used to implement the classes, demonstration, tests, documentation, and diagram generator, and to run the checks.
+AI was used to create diagrams and fix errors.
