@@ -1,15 +1,19 @@
 public class Main {
     public static void main(String[] args) {
-        Artist nova = new Artist("Aru Nova", "pop", 2018);
-        Artist steppe = new Artist("Steppe Echo", "indie", 2021);
+        Artist kairat = new Artist("Қайрат Нұртас", "pop", 2008);
+        Artist sadraddin = new Artist("Sadraddin", "pop", 2020);
+        Artist moldanazar = new Artist("Moldanazar", "indie pop", 2013);
         Artist unknown = new Artist("  ", null, 1800);
-        Song shared = new Song("City Lights", nova, 185);
-        Song second = new Song("Nurali", nova, 212);
-        Song third = new Song("Open Sky", steppe, 240);
-        Song fourth = new Song("Night Train", steppe, 198);
+        Song shared = new Song("Ауырмайды жүрек", kairat, 201);
+        Song second = new Song("Арман", kairat, 266);
+        Song third = new Song("Алия", sadraddin, 166);
+        Song fourth = new Song("Ақпен бірге", moldanazar, 260);
         Song invalid = new Song(null, null, -5);
 
-        System.out.println("Artists: " + nova + " | " + steppe);
+        System.out.println("Artists:");
+        System.out.println(kairat);
+        System.out.println(sadraddin);
+        System.out.println(moldanazar);
         System.out.println("Invalid artist: " + unknown);
         System.out.println("Invalid song: " + invalid);
 
